@@ -62,3 +62,35 @@ The application was developed with the following objectives:
 
 6. **Reduce Recording Inconsistencies**  
    Support more consistent transaction and inventory records through connected application workflows.
+
+
+## System Users & Features
+
+The application supports three main user roles, each with specific responsibilities and system functions.
+
+### 1. Cashier
+
+- Create customer orders.
+- Select products and quantities.
+- Apply discounts based on purchase conditions.
+- Process payments and calculate change.
+- Generate and print transaction receipts.
+- Access transaction reports.
+
+### 2. Warehouse Employee
+
+- View product stock availability.
+- Record incoming goods.
+- Record outgoing goods.
+- Maintain stock-related records.
+- Access inventory reports.
+
+### 3. Manager
+
+- Manage supplier information.
+- Manage customer information.
+- Manage employee information.
+- Review operational reports.
+- Update product prices.
+
+These role-based features were designed to support daily retail activities and improve coordination between different operational functions.
