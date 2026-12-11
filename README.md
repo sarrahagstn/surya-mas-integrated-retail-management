@@ -94,3 +94,34 @@ The application supports three main user roles, each with specific responsibilit
 - Update product prices.
 
 These role-based features were designed to support daily retail activities and improve coordination between different operational functions.
+
+## System Workflow & Integration
+
+The application was designed to connect the main operational workflows of the store.
+
+### Sales Workflow
+
+1. The cashier creates a customer order.
+2. Products and quantities are selected.
+3. Applicable discounts are processed.
+4. The transaction is confirmed.
+5. Payment and change are calculated.
+6. A receipt is generated.
+7. Transaction records are available for reporting.
+
+### Warehouse Workflow
+
+1. Warehouse employees record incoming goods.
+2. Outgoing goods are recorded.
+3. Stock information is maintained in the system.
+4. Inventory reports provide visibility into stock records.
+
+### Management Workflow
+
+1. The manager maintains supplier, customer, and employee information.
+2. The manager reviews operational reports.
+3. Product prices can be updated through the management interface.
+
+### Integration Concept
+
+The system was designed to connect sales transactions with inventory records, helping the cashier, warehouse employee, and manager work with more consistent business information.
