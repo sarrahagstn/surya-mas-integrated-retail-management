@@ -40,3 +40,25 @@ The main problems identified were:
 
 5. **Limited Information Integration**  
    Business information needed to be better connected to support cashier, warehouse, and management activities.
+
+## Project Objectives
+
+The application was developed with the following objectives:
+
+1. **Integrate Retail Workflows**  
+   Connect cashier, warehouse, and management activities through a web-based system.
+
+2. **Improve Stock Information Visibility**  
+   Make product stock information accessible to support cashier and warehouse operations.
+
+3. **Support Inventory Management**  
+   Provide features to record incoming and outgoing goods.
+
+4. **Support Sales Transactions**  
+   Facilitate customer orders, product selection, discounts, payment processing, and receipt generation.
+
+5. **Support Management Activities**  
+   Provide access to business information and operational reports.
+
+6. **Reduce Recording Inconsistencies**  
+   Support more consistent transaction and inventory records through connected application workflows.
